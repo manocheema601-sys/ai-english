@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ai-english-teacher</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.body.innerHTML = `
+          <div style="padding: 40px; text-align: center; font-family: sans-serif; background: #fee2e2; height: 100vh; color: #991b1b;">
+            <h1 style="font-size: 3rem; margin-bottom: 20px;">⚠️ Please Do Not Open This File Directly!</h1>
+            <h2 style="font-size: 2rem;">براہ کرم index.html پر کلک مت کریں۔</h2>
+            <p style="font-size: 1.5rem; margin-top: 20px;">اسے چلانے کے لیے اپنے فولڈر میں موجود <b>start.bat</b> یا <b>start</b> نام کی فائل پر ڈبل کلک کریں۔</p>
+            <p style="font-size: 1.2rem; margin-top: 10px;">یہ ایک جدید ویب ایپلیکیشن ہے جسے چلنے کے لیے لوکل سرور کی ضرورت ہوتی ہے۔</p>
+          </div>
+        `;
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
